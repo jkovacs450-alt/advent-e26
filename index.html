@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#fffefb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Advent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Elaine’s Adventskalender</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600&family=Caveat:wght@500;600&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="snow"></div>
+<main>
+  <div class="garland" id="garland"></div>
+  <header>
+    <div class="hearts">♡ ♥ ♡</div>
+    <h1 id="ttl">Elaine’s Adventskalender</h1>
+    <p class="sub">24 Türchen voller Liebe, nur für dich</p>
+    <div class="note" id="note">Hallo mein Schatz, es kam vielleicht nicht ganz pünktlich, und kreativ ist es vielleicht auch nicht, vor allem, weil du es schon erraten hattest. Zugeben wollte ich es trotzdem nicht ;C Aber ich habe es mit ganz viel Liebe gemacht. Das ist meine Art, dir zu zeigen, wie sehr ich dich liebe. ♥</div>
+  </header>
+  <div class="grid" id="grid"></div>
+  <div class="probe"><div id="probe"></div><p>Probetürchen: Kopie von Türchen 9 (wird später entfernt)</p></div>
+  <p class="love">Mit ganz viel Liebe für dich ♥</p>
+  <div class="preview" id="pv" hidden>
+    Vorschau-Modus (nur zum Testen, später entfernen)
+    <input type="range" id="day" min="0" max="24" value="0">
+    <div id="dayLabel"></div>
+    <button id="reset">Test beenden</button>
+  </div>
+</main>
+<div class="modal" id="modal"><div class="sheet">
+  <div class="day" id="mDay"></div>
+  <div class="pic" id="mPic"></div>
+  <p class="msg" id="mMsg"></p>
+  <div class="links" id="mLinks"></div>
+  <button class="close" id="close">Tür schließen</button>
+</div></div>
+<script src="script.js"></script>
+</body>
+</html>
